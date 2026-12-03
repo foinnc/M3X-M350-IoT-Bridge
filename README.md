@@ -128,6 +128,8 @@ This project is 100% open-source, and building it yourself is always encouraged!
 However, if you don't have access to 3D printing/PCB fabrication, or simply want to save time, fully assembled and bench-tested units (with an industrial enclosure and verified DB9 serial cable) are available:
 
 - **Official Store:** [foinnccnc.com](https://foinnccnc.com)
+- **Ready-made M3X:** [FOINNC product page](https://foinnccnc.com/products/m3x-wireless-cnc-bridge-m350)
+- **AliExpress:** [FOINNC store](https://www.aliexpress.com/store/1105844923)
 - **Technical Support & Feedback:** [foinnc@gmail.com](mailto:foinnc@gmail.com)
 - **WhatsApp Community / Direct Chat:** [+86 13923726521](https://wa.me/8613923726521)
 
